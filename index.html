@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasa Baja Ringan Profesional | Konstruksi Kokoh & Terpercaya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Baja<span>Utama</span></div>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#tentang">profil</a></li>
+                <li><a href="#layanan">Layanan</a></li>
+                <li><a href="#proyek">Galeri</a></li>
+                <li><a href="#kontak" class="btn-kontak">Konsultasi Gratis</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Solusi Atap Baja Ringan Kokoh, Presisi, dan Bergaransi</h1>
+            <p>Kami menyediakan jasa pemasangan rangka baja ringan dengan material standar SNI untuk keamanan hunian impian Anda.</p>
+            <a href="#kontak" class="btn-main">Minta Penawaran Harga</a>
+        </div>
+    </section>
+
+    <section id="tentang">
+        <h2>Profil Perusahaan</h2>
+        <div class="container">
+            <p><strong>Baja Utama</strong> adalah spesialis konstruksi baja ringan yang telah berpengalaman lebih dari 10 tahun dalam melayani kebutuhan atap rumah, gudang, hingga gedung perkantoran. Kami mengedepankan kualitas material dan ketepatan waktu pengerjaan demi kepuasan pelanggan.</p>
+            <div class="keunggulan">
+                <div class="item">✓ Teknisi Berpengalaman</div>
+                <div class="item">✓ Material Standar SNI</div>
+                <div class="item">✓ Garansi Struktur 10 Tahun</div>
+                <div class="item">✓ Gratis Survey & Desain</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="layanan" class="bg-light">
+        <h2>Layanan Unggulan Kami</h2>
+        <div class="grid-layanan">
+    <div class="card">
+        <h3>Rangka Atap Rumah</h3>
+        <p>Pemasangan rangka atap baja ringan untuk rumah tinggal dengan perhitungan struktur yang akurat.</p>
+        <img src="image01.jpeg" class="img-layanan">
+    </div>
+
+    <div class="card">
+        <h3>Kanopi Baja Ringan</h3>
+        <p>Solusi parkir kendaraan atau teras yang elegan dengan berbagai pilihan atap (spandek, alderon, dll).</p>
+        <img src="image002.jpeg" class="img-layanan">
+    </div>
+
+    <div class="card" style="flex: 1; min-width: 300px; max-width: 400px; border: 1px solid #ddd; border-radius: 10px; padding: 15px; background: #fff;">
+        <h3>Renovasi Atap</h3>
+        <p>Penggantian rangka kayu lama ke baja ringan tanpa merusak struktur utama bangunan.</p>
+        <img src="image002.jpeg" style="width: 100%; border-radius: 10px; margin-top: 10px;">
+    </div>
+
+    <div class="card" style="flex: 1; min-width: 300px; max-width: 400px; border: 1px solid #ddd; border-radius: 10px; padding: 20px; background: #fff; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+        <h3 style="text-align: center;">Estimasi Biaya Atap</h3>
+        <p style="font-size: 14px; color: #666;">Hitung perkiraan kebutuhan biaya Anda:</p>
+        
+        <input type="number" id="luasAtap" placeholder="Masukkan Luas (m2)" style="width: 100%; padding: 12px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box;">
+        
+        <button onclick="hitungEstimasi()" style="width: 100%; padding: 12px; background: #2c3e50; color: white; border: none; border-radius: 5px; font-weight: bold; cursor: pointer;">Hitung Estimasi</button>
+
+        <div id="hasil" style="display: none; margin-top: 15px; text-align: center; border-top: 1px solid #eee; padding-top: 10px;">
+            <p style="margin: 0; color: #666;">Total Estimasi:</p>
+            <h2 id="biayaTotal" style="color: #e67e22; margin: 5px 0;"></h2>
+            <p style="font-size: 12px; color: #999;">*Harga standar Rp 150.000/m2</p>
+        </div>
+    </div>
+
+</div>
+
+    </div>
+</div>
+
+    </section>
+
+    <section id="kontak">
+        <h2>Hubungi Kami Sekarang</h2>
+        <p>Konsultasikan kebutuhan konstruksi Anda dengan tim ahli kami secara gratis.</p>
+        <div class="info-kontak">
+            <p>📍 Alamat: Jl. Industri Baja No. 123, Jakarta Raya</p>
+            <p>📞 WhatsApp: 0812-XXXX-XXXX</p>
+            <p>📧 Email: info@bajautama.com</p>
+	    <p>&copy; 2026 Baja Utama Konstruksi. All Rights Reserved.</p>         
+<script>
+function hitungEstimasi() {
+    // 1. Ambil angka dari input
+    const luas = document.getElementById('luasAtap').value;
+    
+    // 2. Tentukan harga (misal 150rb)
+    const hargaPerMeter = 150000; 
+    
+    // 3. Ambil elemen tempat menampilkan hasil
+    const divHasil = document.getElementById('hasil');
+    const teksBiaya = document.getElementById('biayaTotal');
+
+    if (luas > 0) {
+        // 4. Hitung total
+        const total = luas * hargaPerMeter;
+        
+        // 5. Tampilkan hasil dengan format rupiah
+        teksBiaya.innerHTML = "Rp " + total.toLocaleString('id-ID');
+        divHasil.style.display = "block"; // Munculkan kotaknya
+    } else {
+        alert("Masukkan luas bangunan terlebih dahulu!");
+    }
+}
+</script>
+   
+</body>
+</html>
